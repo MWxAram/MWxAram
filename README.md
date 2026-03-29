@@ -61,4 +61,8 @@
 
 ## 📫 Contact
 
-- Discord: aram_adamyan 
+- Discord: aram_adamyan
+
+  ## 🐍 Contribution Snake
+
+![snake](https://github.com/MWxAram/MWxAram/blob/output/github-contribution-grid-snake.svg)
