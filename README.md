@@ -55,7 +55,31 @@
 
 ## 🚀 Projects
 
-🔹 Coming soon...  
+### 🎮 Browser Game (JavaScript)
+Interactive browser game built with HTML, CSS and JavaScript  
+Includes game mechanics, animations and UI  
+➡️ https://github.com/MWxAram/game-project
+
+---
+
+### 💻 PHP Web System
+Multi-page web application with backend logic  
+Includes user system, data handling and dynamic pages  
+➡️ https://github.com/MWxAram/php-web-system
+
+---
+
+### 🛒 Web Shop System
+Advanced PHP project with multiple modules  
+Includes shop logic, user accounts and product handling  
+➡️ https://github.com/MWxAram/web-shop
+
+---
+
+### ⚙️ C++ Game System
+Object-oriented game logic system in C++  
+Includes player classes, battle system and file handling  
+➡️ https://github.com/MWxAram/cpp-game-system
 
 ---
 
