@@ -65,4 +65,4 @@
 
   ## 🐍 Contribution Snake
 
-![snake](https://github.com/MWxAram/MWxAram/blob/output/github-contribution-grid-snake.svg)
+![snake](https://github.com/MWxAram/.github/blob/output/github-contribution-grid-snake.svg)
