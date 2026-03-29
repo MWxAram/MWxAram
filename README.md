@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:003322&height=200&section=header&text=Game%20Developer&fontColor=ffffff&fontSize=40&animation=fadeIn"/>
+</p>
+
 <h1 align="center">🟢 MWxAram</h1>
 <h3 align="center">Game & Systems Developer</h3>
 
