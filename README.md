@@ -33,18 +33,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MWxAram&show_icons=true&theme=dark&title_color=00ff88&icon_color=00ff88">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MWxAram&layout=compact&theme=dark&title_color=00ff88">
-</p>
-
----
-
 ## 🔥 Activity
 
 <p align="center">
@@ -71,7 +59,7 @@ Includes user system, data handling and dynamic pages
 
 ### 🛒 Web Shop System
 Advanced PHP project with multiple modules  
-Includes shop logic, user accounts and product handling  
+Includes shop logic, user accounts and product handling      
 ➡️ https://github.com/MWxAram/web-shop
 
 ---
@@ -83,10 +71,12 @@ Includes player classes, battle system and file handling
 
 ---
 
+### 📱 Website Adaptation
+adapting someone else's website for phones and large screens         
+➡️ https://github.com/MWxAram/responsive-website
+
 ## 📫 Contact
 
 - Discord: aram_adamyan
 
-  ## 🐍 Contribution Snake
 
-![snake](https://github.com/MWxAram/.github/blob/output/github-contribution-grid-snake.svg)
